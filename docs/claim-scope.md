@@ -106,7 +106,7 @@ The complete [Lean project](../README.md) now
 checks the universal spectral-error bound, positive infimum, target rank and
 projector properties, and a constructive strict comparison with rank-one LoRA.
 The [receipt](../verification/result.json) records
-18 audited theorem dependencies with only Lean's standard axioms. The exact
+79 audited theorem dependencies (18 in `v1.0.0`) with only Lean's standard axioms. The exact
 paper-to-statement correspondence remains a source interpretation checked in
 this audit; Lean does not parse and adjudicate the paper's prose.
 

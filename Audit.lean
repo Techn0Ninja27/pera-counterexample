@@ -18,8 +18,72 @@ import PeraVerification
 #print axioms PeraVerification.certified_error_interval
 #print axioms PeraVerification.lora_rank_one_error_lower_bound
 #print axioms PeraVerification.fixed_pera_beats_rank_one_lora
+#print axioms PeraVerification.improved_pera_operator_norm_le
+#print axioms PeraVerification.improved_optimal_error_upper_bound
+#print axioms PeraVerification.improved_bound_lt_previous_bound
+#print axioms PeraVerification.lower_bound_lt_improved_bound
+#print axioms PeraVerification.improved_error_interval
+#print axioms PeraVerification.bilinear_sq_le_opNorm
+#print axioms PeraVerification.relaxed_mixed_lower_bound
+#print axioms PeraVerification.relaxed_mixed_lower_bound_ca
+#print axioms PeraVerification.pera_mixed_lower_bound
+#print axioms PeraVerification.pera_mixed_lower_bound_ca
+#print axioms PeraVerification.relaxed_right_kernel_lower_bound
+#print axioms PeraVerification.relaxed_left_kernel_lower_bound
+#print axioms PeraVerification.pera_right_kernel_lower_bound
+#print axioms PeraVerification.pera_left_kernel_lower_bound
+#print axioms PeraVerification.relaxed_right_kernel_rho_bound
+#print axioms PeraVerification.relaxed_left_kernel_rho_bound
+#print axioms PeraVerification.relaxed_axis_test
+#print axioms PeraVerification.relaxed_error_ge
+#print axioms PeraVerification.pera_error_lower_bound_058
+#print axioms PeraVerification.improved_optimal_error_lower_bound
+#print axioms PeraVerification.previous_lower_bound_lt_new
+#print axioms PeraVerification.certified_error_interval_058
 
 #print PeraVerification.pera_error_lower_bound
 #print PeraVerification.rank_two_counterexample
 #print PeraVerification.certified_error_interval
 #print PeraVerification.fixed_pera_beats_rank_one_lora
+#print PeraVerification.improved_error_interval
+#print PeraVerification.relaxed_error_ge
+#print PeraVerification.certified_error_interval_058
+#print axioms PeraVerification.tight_pera_operator_norm_le
+#print axioms PeraVerification.tight_optimal_error_upper_bound
+#print axioms PeraVerification.tight_bound_lt_improved
+#print axioms PeraVerification.R1_bound
+#print axioms PeraVerification.R2_bound
+#print axioms PeraVerification.R1_perp
+#print axioms PeraVerification.R2_perp
+#print axioms PeraVerification.R1_cross
+#print axioms PeraVerification.R2_cross
+#print axioms PeraVerification.K_right
+#print axioms PeraVerification.K_left
+#print axioms PeraVerification.sos_template
+#print axioms PeraVerification.sos_template_weak
+#print axioms PeraVerification.four_bound_template
+#print axioms PeraVerification.four_bound_template_weak
+#print axioms PeraVerification.error_swap
+#print axioms PeraVerification.error_perm
+#print axioms PeraVerification.error_smul
+#print axioms PeraVerification.norm_submatrix
+#print axioms PeraVerification.reduce_to_normalized
+#print axioms PeraVerification.pera_bound_of_normalized
+#print axioms PeraVerification.pera_bound_of_normalized_sq
+#print axioms PeraVerification.Sos.rows_contra
+#print axioms PeraVerification.Sos.nonneg_chunk
+#print axioms PeraVerification.X_bound
+#print axioms PeraVerification.QT_of_lt
+#print axioms PeraVerification.XY_of_QT
+#print axioms PeraVerification.det_identity
+#print axioms PeraVerification.trace_identity
+#print axioms PeraVerification.regionA
+#print axioms PeraVerification.regionB1
+#print axioms PeraVerification.regionB2
+#print axioms PeraVerification.sos_normalized
+#print axioms PeraVerification.sos_optimal_error_lower_bound
+#print axioms PeraVerification.pera_error_lower_bound_065
+#print axioms PeraVerification.sos_normalized_4238
+#print axioms PeraVerification.sos_optimal_error_lower_bound_4238
+#print axioms PeraVerification.optimal_error_lower_bound_0650999
+#print axioms PeraVerification.certified_error_interval_sos

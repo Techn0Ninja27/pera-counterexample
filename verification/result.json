@@ -1,6 +1,6 @@
 {
   "schema": "pera-lean-verification.v1",
-  "date_utc": "2026-11-18T11:55:59.733007+00:00",
+  "date_utc": "2026-12-07T12:50:53.703612+00:00",
   "status": "verified",
   "command_exit_codes": {
     "build": 0,
@@ -97,6 +97,311 @@
       "propext",
       "Classical.choice",
       "Quot.sound"
+    ],
+    "PeraVerification.improved_pera_operator_norm_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PeraVerification.improved_optimal_error_upper_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PeraVerification.improved_bound_lt_previous_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PeraVerification.lower_bound_lt_improved_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PeraVerification.improved_error_interval": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PeraVerification.bilinear_sq_le_opNorm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PeraVerification.relaxed_mixed_lower_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PeraVerification.relaxed_mixed_lower_bound_ca": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PeraVerification.pera_mixed_lower_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PeraVerification.pera_mixed_lower_bound_ca": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PeraVerification.relaxed_right_kernel_lower_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PeraVerification.relaxed_left_kernel_lower_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PeraVerification.pera_right_kernel_lower_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PeraVerification.pera_left_kernel_lower_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PeraVerification.relaxed_right_kernel_rho_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PeraVerification.relaxed_left_kernel_rho_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PeraVerification.relaxed_axis_test": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PeraVerification.relaxed_error_ge": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PeraVerification.pera_error_lower_bound_058": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PeraVerification.improved_optimal_error_lower_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PeraVerification.previous_lower_bound_lt_new": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PeraVerification.certified_error_interval_058": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PeraVerification.tight_pera_operator_norm_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PeraVerification.tight_optimal_error_upper_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PeraVerification.tight_bound_lt_improved": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PeraVerification.R1_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PeraVerification.R2_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PeraVerification.R1_perp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PeraVerification.R2_perp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PeraVerification.R1_cross": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PeraVerification.R2_cross": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PeraVerification.K_right": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PeraVerification.K_left": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PeraVerification.sos_template": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PeraVerification.sos_template_weak": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PeraVerification.four_bound_template": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PeraVerification.four_bound_template_weak": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PeraVerification.error_swap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PeraVerification.error_perm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PeraVerification.error_smul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PeraVerification.norm_submatrix": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PeraVerification.reduce_to_normalized": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PeraVerification.pera_bound_of_normalized": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PeraVerification.pera_bound_of_normalized_sq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PeraVerification.Sos.rows_contra": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PeraVerification.Sos.nonneg_chunk": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PeraVerification.X_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PeraVerification.QT_of_lt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PeraVerification.XY_of_QT": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PeraVerification.det_identity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PeraVerification.trace_identity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PeraVerification.regionA": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PeraVerification.regionB1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PeraVerification.regionB2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PeraVerification.sos_normalized": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PeraVerification.sos_optimal_error_lower_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PeraVerification.pera_error_lower_bound_065": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PeraVerification.sos_normalized_4238": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PeraVerification.sos_optimal_error_lower_bound_4238": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PeraVerification.optimal_error_lower_bound_0650999": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PeraVerification.certified_error_interval_sos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
     ]
   },
   "expected_theorems": [
@@ -117,7 +422,68 @@
     "PeraVerification.optimal_error_upper_bound",
     "PeraVerification.certified_error_interval",
     "PeraVerification.lora_rank_one_error_lower_bound",
-    "PeraVerification.fixed_pera_beats_rank_one_lora"
+    "PeraVerification.fixed_pera_beats_rank_one_lora",
+    "PeraVerification.improved_pera_operator_norm_le",
+    "PeraVerification.improved_optimal_error_upper_bound",
+    "PeraVerification.improved_bound_lt_previous_bound",
+    "PeraVerification.lower_bound_lt_improved_bound",
+    "PeraVerification.improved_error_interval",
+    "PeraVerification.bilinear_sq_le_opNorm",
+    "PeraVerification.relaxed_mixed_lower_bound",
+    "PeraVerification.relaxed_mixed_lower_bound_ca",
+    "PeraVerification.pera_mixed_lower_bound",
+    "PeraVerification.pera_mixed_lower_bound_ca",
+    "PeraVerification.relaxed_right_kernel_lower_bound",
+    "PeraVerification.relaxed_left_kernel_lower_bound",
+    "PeraVerification.pera_right_kernel_lower_bound",
+    "PeraVerification.pera_left_kernel_lower_bound",
+    "PeraVerification.relaxed_right_kernel_rho_bound",
+    "PeraVerification.relaxed_left_kernel_rho_bound",
+    "PeraVerification.relaxed_axis_test",
+    "PeraVerification.relaxed_error_ge",
+    "PeraVerification.pera_error_lower_bound_058",
+    "PeraVerification.improved_optimal_error_lower_bound",
+    "PeraVerification.previous_lower_bound_lt_new",
+    "PeraVerification.certified_error_interval_058",
+    "PeraVerification.tight_pera_operator_norm_le",
+    "PeraVerification.tight_optimal_error_upper_bound",
+    "PeraVerification.tight_bound_lt_improved",
+    "PeraVerification.R1_bound",
+    "PeraVerification.R2_bound",
+    "PeraVerification.R1_perp",
+    "PeraVerification.R2_perp",
+    "PeraVerification.R1_cross",
+    "PeraVerification.R2_cross",
+    "PeraVerification.K_right",
+    "PeraVerification.K_left",
+    "PeraVerification.sos_template",
+    "PeraVerification.sos_template_weak",
+    "PeraVerification.four_bound_template",
+    "PeraVerification.four_bound_template_weak",
+    "PeraVerification.error_swap",
+    "PeraVerification.error_perm",
+    "PeraVerification.error_smul",
+    "PeraVerification.norm_submatrix",
+    "PeraVerification.reduce_to_normalized",
+    "PeraVerification.pera_bound_of_normalized",
+    "PeraVerification.pera_bound_of_normalized_sq",
+    "PeraVerification.Sos.rows_contra",
+    "PeraVerification.Sos.nonneg_chunk",
+    "PeraVerification.X_bound",
+    "PeraVerification.QT_of_lt",
+    "PeraVerification.XY_of_QT",
+    "PeraVerification.det_identity",
+    "PeraVerification.trace_identity",
+    "PeraVerification.regionA",
+    "PeraVerification.regionB1",
+    "PeraVerification.regionB2",
+    "PeraVerification.sos_normalized",
+    "PeraVerification.sos_optimal_error_lower_bound",
+    "PeraVerification.pera_error_lower_bound_065",
+    "PeraVerification.sos_normalized_4238",
+    "PeraVerification.sos_optimal_error_lower_bound_4238",
+    "PeraVerification.optimal_error_lower_bound_0650999",
+    "PeraVerification.certified_error_interval_sos"
   ],
   "allowed_standard_axioms": [
     "Classical.choice",
@@ -125,23 +491,192 @@
     "propext"
   ],
   "source_sha256": {
-    "PeraVerification.lean": "eddc8107dc96b4c509042d7613de2c08af80b8645316f391193fd88b52c6b392",
-    "Audit.lean": "df42e8a0a02602a6f26c7126567791209e062a70d29bb31a1ef322fe6abfded4",
+    "PeraVerification.lean": "e6e80dddf9bafff728849f58354889e357facdabdd0b93681f7de084bcaf7259",
+    "Audit.lean": "7f6f011fa0db05049dedc279c96e9c9c47f7c5d70a8ee05c2f512647a9b88342",
     "PeraVerification/Counterexample.lean": "e339841d0f013bbb4ef412decb872ae8fdaee1b2cc731c07dcacc68a207ac076",
+    "PeraVerification/ImprovedBound.lean": "af13d580027112adc20d45fe436a31350afde6217c978ab6fd6f37d59cb13788",
+    "PeraVerification/ImprovedLowerBound.lean": "7f97046ac160f0fd33513005ada11efd18aa38f72375f0a40ffdb57f2c47241c",
     "PeraVerification/KernelWitness.lean": "93b9e7c90c5bc3425da1950bea29d464e99e80d42261f6e0ca9818a226950401",
     "PeraVerification/LoRAComparison.lean": "2962e069fa98bae8cde3996d0ea60e0f7a9b0f5981baf26a3fcb5d96685ced87",
+    "PeraVerification/PolynomialBounds.lean": "ab1b9f013f0c8025cbfa4a4a57b0ab827f99a345c6e3e40989af68a59d0754ec",
     "PeraVerification/ScalarBound.lean": "a80201ab8eda9ccfee62c3c36a038d4267e742d0b6f16514bbd4874a990a3a2b",
+    "PeraVerification/SosBound.lean": "66fc0143fd42df38038a9fe6418dff8809764778b36871ae79e2a5d015e300a7",
+    "PeraVerification/SosBound4238.lean": "14bbbac407a63cac5cec6594f87e252d00e3ed94b798f90dd03a020d311cdc7e",
+    "PeraVerification/SosCertA.lean": "81f01375cbb91d18783f2149611f719413f133a824fb17a4fd36158b072c3c1d",
+    "PeraVerification/SosCertA4238.lean": "bce352f90bde975cef47ef9b70db7b47fc5babee6ea56f29f04bfc10556e8a0c",
+    "PeraVerification/SosCertA4238Base.lean": "938039751be29ac4098caeeca7537871acc4bcb35174c05c030ea7be13668a80",
+    "PeraVerification/SosCertA4238Chunks0.lean": "2ec8747569e0ed1f8405ae4cf881481641463e85a251784e5cef2a0fab122cde",
+    "PeraVerification/SosCertA4238Chunks1.lean": "aeba2e6ac62f4669aecf704c3e7de7b915907950fc95ccdd3a9a6427f8d07e54",
+    "PeraVerification/SosCertABase.lean": "a15b4a1914429a8b7d70c2554ab0fae0f2d7e0f477630f9e377947a96df3f9f6",
+    "PeraVerification/SosCertAChunks0.lean": "d2a4baf754f68c42dbd175268636483899f46eb8ce4411dc8a92755ee46b0972",
+    "PeraVerification/SosCertAChunks1.lean": "27f2c83719643f945504f14dac81c5293b0c856c1bc82d188b591e64b8c8f9b5",
+    "PeraVerification/SosCertB1.lean": "8006fb81456a9674bc5858b3dde545bf824794e25590e4ba7064fdb1b5ad4187",
+    "PeraVerification/SosCertB14238.lean": "18618a9b592dec22e658acab3dd811cf77ce89c788bf3853af28c91b0e27a264",
+    "PeraVerification/SosCertB14238Base.lean": "fda91835809b1a0ed1b79aab3a0f85d5b775979fcef8d95ad7710009b22fe219",
+    "PeraVerification/SosCertB14238Chunks0.lean": "d4bfb6f9d5693ab3280b74a70f81fa130d6961ee6d478914fefcc27787fb9a9c",
+    "PeraVerification/SosCertB14238Chunks1.lean": "9b314808598602ddc006700794765a2af80af5f9d33b7c0c9bdc14561051fb8e",
+    "PeraVerification/SosCertB14238Chunks10.lean": "14ab9d151a0288b0e9d88a77c398d3b928a95ef4243a382a4d4fa2e48fd1a7a9",
+    "PeraVerification/SosCertB14238Chunks11.lean": "1008c29866d730d07f9c97dc44d5b538dee7440e4ccb3065096b783039a2a651",
+    "PeraVerification/SosCertB14238Chunks12.lean": "54c8fc2ce9d574616d7cbb8abd85cd9d73ebe74f2d1e0bc0ac1b2dd16616db4b",
+    "PeraVerification/SosCertB14238Chunks13.lean": "e45936772560be347639d2ba401e438143aaafed8f8c0bb12a7b96add2acde0d",
+    "PeraVerification/SosCertB14238Chunks14.lean": "52b0bff1407af5b6adf9578f34fef24e887ff4608d7322a1033723b9300646ad",
+    "PeraVerification/SosCertB14238Chunks15.lean": "f4ad4f03038bf38ab5428d14e0d3f267b8395154a1994488974a8ad852ead3b6",
+    "PeraVerification/SosCertB14238Chunks2.lean": "8d7f75570e38a78df0a277fa76e4fc20055a623ed7a7f0897a79b220c3531480",
+    "PeraVerification/SosCertB14238Chunks3.lean": "69b4d8dcfcbbff7014b05ce28e23c59db9414b9855fed3ed968c9c563e6655fc",
+    "PeraVerification/SosCertB14238Chunks4.lean": "ca0537b82042a920d7699ddfb58948c01f06d7cb987ed5ba20da9c88fd1ac349",
+    "PeraVerification/SosCertB14238Chunks5.lean": "42ed199bc3729015ab4a525ceff1aa07449a5840c48fb0649946c1697777b1a8",
+    "PeraVerification/SosCertB14238Chunks6.lean": "abd3b86819c10cd4e28b8ee45e01068a3bc69b2e03e320bc2dcf4218e4870640",
+    "PeraVerification/SosCertB14238Chunks7.lean": "d61fcee145665a1e4fc80c2f872ac07f768f191970daa5d75f020386531e309a",
+    "PeraVerification/SosCertB14238Chunks8.lean": "a0e3bc681dfcb7b73e65cb8855a72a11ec739b61455fa53a4714264347613bb3",
+    "PeraVerification/SosCertB14238Chunks9.lean": "4bc77935d5b9a37ddbdd346666aa47bfda2b75e48542863047f030706291d89a",
+    "PeraVerification/SosCertB1Base.lean": "c40956302dfd4719ae46ef59235b5a7fa16765e282139ac915019e38c07865ec",
+    "PeraVerification/SosCertB1Chunks0.lean": "f4897060e1d71b1ed81ee995cda3467fb120b4ae5d19c23025cad2e728a917d1",
+    "PeraVerification/SosCertB1Chunks1.lean": "e18116e4313e5a1d5a021238bfd5a7e2bbc1dcf095860e2adcc305612d01ecd5",
+    "PeraVerification/SosCertB1Chunks10.lean": "7b22352eef604e541b737a89755959e866d8a86a0f8e111e572de63e1ff772d5",
+    "PeraVerification/SosCertB1Chunks11.lean": "22b26d226845c2692a9398a5eea88a2e077fd3efe6f125a6fde5b19aaebef0a3",
+    "PeraVerification/SosCertB1Chunks12.lean": "6a98f0f5cb41c5f5c520a746ffadf49783f07e7a751257c78bea5b5790cd2244",
+    "PeraVerification/SosCertB1Chunks13.lean": "47957e259af9d390e8ce11350f3498c2bc0f2b060419cb1ab759e1010056a6bd",
+    "PeraVerification/SosCertB1Chunks14.lean": "f6836ede6f4665f1aaf9cee56e3ad2304d6786707b58a1f3939331a6df40899d",
+    "PeraVerification/SosCertB1Chunks15.lean": "b6a8e846066de77062bbe29fb4badad0e1cc49d68750ca0318b80e58e7859e57",
+    "PeraVerification/SosCertB1Chunks2.lean": "a8ce8f93f892ab1e5b23e1be39c3f5178d165d41fd400ec3b08ef79c30d025d0",
+    "PeraVerification/SosCertB1Chunks3.lean": "351cacfd74ee4cb9c2e3bc3b4869763b90fde819092b082c782d20a7f96805be",
+    "PeraVerification/SosCertB1Chunks4.lean": "494c57712f7c4c247fee7ad85cbb92e67c26b8be2a95cb7b32299f497dc94cc3",
+    "PeraVerification/SosCertB1Chunks5.lean": "2c75a9ad2ba332d091de7b1a9f03d7573211145a81d268292ed72675314ac6eb",
+    "PeraVerification/SosCertB1Chunks6.lean": "14750d19ea1f7d4bad8ce8a851437fee0868ea7148b6c8427d1fce564ac464c0",
+    "PeraVerification/SosCertB1Chunks7.lean": "e030599806b86b892ea3aeb08e85ecf856d095b7a6c392c1ab220d8985e8784b",
+    "PeraVerification/SosCertB1Chunks8.lean": "cd6127b44089a7f0f99c84b51b352dd6ef50d5b1bc15b3fa1816ef01abd5cad7",
+    "PeraVerification/SosCertB1Chunks9.lean": "f5e6ca8b3fe12b8f4673cfdd644369307b558ed8c20bb130ed09ee2698247f4d",
+    "PeraVerification/SosCertB2.lean": "f9d742c8ba881f931c7ed508ca0452c80a6cbe31cc09c539719f2ba648ad1ed4",
+    "PeraVerification/SosCertB24238.lean": "30fd4442fce949d9ee0a3df346cd357492093781c8078975288914fa0f9d7070",
+    "PeraVerification/SosCertB24238Base.lean": "02aade661c4fae151e8af6de7eb330c23faec727a7d6a2ef389b7426a26ddb7d",
+    "PeraVerification/SosCertB24238Chunks0.lean": "cee06e604296bf02586e77b00a87991894620aeff9d3a98861c29db2cdab921b",
+    "PeraVerification/SosCertB24238Chunks1.lean": "9dea21bba45893b7e0391df5207614955d30be675373e31ae73a08d02faaf663",
+    "PeraVerification/SosCertB24238Chunks10.lean": "7703c11b8638051c4fb2d88eada711f4de6968b8ce9b2cf8f142c48fc03f1a55",
+    "PeraVerification/SosCertB24238Chunks11.lean": "8f1eec389e5587754b3e1a55d0b1453b42ad0b61a26aa135dda0dcc6b1323fcf",
+    "PeraVerification/SosCertB24238Chunks12.lean": "268d914d846b6c1b37ba7ff1d262ae250d8cc4b4950c9310a77267d1c2087a76",
+    "PeraVerification/SosCertB24238Chunks13.lean": "52102aa62946faa38d58abd287c70ab00eb4ba9776004c46a89ddb84ad365320",
+    "PeraVerification/SosCertB24238Chunks14.lean": "6bfc1b49055c4ad1d4aae155dd25443a017269d505f73ef96b7964841dca87ff",
+    "PeraVerification/SosCertB24238Chunks15.lean": "52847758063f01ebbfa8c7915b7d05e624691f7915e2a138b3a0c48d133f608e",
+    "PeraVerification/SosCertB24238Chunks16.lean": "1d32eb5131409d846ccb40f154eb20d0c962b62229833ad2df7c5a1709902581",
+    "PeraVerification/SosCertB24238Chunks17.lean": "25f0237cc1d115173c30ee956cd76fff6246b763e094fa00898db51be906fb07",
+    "PeraVerification/SosCertB24238Chunks18.lean": "f4bf9286513de761cadbcd7959f4f89750de797c5e2b26b8f704f9fd61fd2b51",
+    "PeraVerification/SosCertB24238Chunks19.lean": "b2009daf7ecc7db3ffb8b7f10bda4d9502f9e98c246c9350d01acdc0a788bb5b",
+    "PeraVerification/SosCertB24238Chunks2.lean": "7f24de1d71c9a3d940e78d1eb38c73f489adcfdd73896389827f64a290cf8369",
+    "PeraVerification/SosCertB24238Chunks20.lean": "990ef542a221ac36f6df45ca1d492575f659e2ef7e9813f94b07e4fd7bbd3435",
+    "PeraVerification/SosCertB24238Chunks21.lean": "43ce0b38e5a41dc63d555c36dd1e118c09cfd0ccf3d4257079472e3c28fc4c50",
+    "PeraVerification/SosCertB24238Chunks22.lean": "ad62831aaff1b459cb626373d5e3d4883da406d8a2f61fa2de713fecd0fb53e2",
+    "PeraVerification/SosCertB24238Chunks23.lean": "b414592db8e9ede22bdf3663e153600e4ee154cf3257d0caa82ac3298da7f909",
+    "PeraVerification/SosCertB24238Chunks24.lean": "59a3d36fac8c8322b540dee44b63ca16698100cc1015bd18416c5013ef18a1ac",
+    "PeraVerification/SosCertB24238Chunks25.lean": "5be327687a7aa023b0c3c549ac3211dccfe27f9e3ddd0a3daeaa559013c989bc",
+    "PeraVerification/SosCertB24238Chunks26.lean": "8e3af1485136a650139cabff79e57f8fe070d0f5ff10f39f360904d97b36467e",
+    "PeraVerification/SosCertB24238Chunks27.lean": "1861851e103109f38e0dcb8e3ee7970edccfcceea6bcd107bdf929e9d3a52896",
+    "PeraVerification/SosCertB24238Chunks28.lean": "060eaa0c6a2139c402fbaacabc5bb2a3b36a000f5ce18ff80933deb4e6089249",
+    "PeraVerification/SosCertB24238Chunks29.lean": "9fb549a4fc5fc8a30328858fa57530f24cc5ee4c69a897e35b505c56fb107498",
+    "PeraVerification/SosCertB24238Chunks3.lean": "4cf98aa27aaf0967c6f9dde65a409876a493cb5927e84930dbfe2d498f5ca985",
+    "PeraVerification/SosCertB24238Chunks30.lean": "77962651915885f278d91210843ce150c0f310a3193bea7977868086bbef3e89",
+    "PeraVerification/SosCertB24238Chunks31.lean": "aef01fdc7d0a3eb226412ff26457e7b672c78eede1126c565e191a6d202b4bc0",
+    "PeraVerification/SosCertB24238Chunks32.lean": "47152eb7c68dde86447edd7ef9a741dd26dcf5b356a7e7c399cc708c9be73c5b",
+    "PeraVerification/SosCertB24238Chunks33.lean": "8a92e6e9df17ba3f37d451d1ef82f91cfe85b141497e1218a660f379ab49cf89",
+    "PeraVerification/SosCertB24238Chunks34.lean": "f316fa4d0fe0ed42d59b675a1274b96d6e33d15b33caf96e1e62c2431331f775",
+    "PeraVerification/SosCertB24238Chunks35.lean": "4abe8351d3a3a2fd8ce1cee6fbb6e38e3a43b6c9a682e6c4807eaa7075f0ec62",
+    "PeraVerification/SosCertB24238Chunks36.lean": "ff038bd2c22061d3ff96ff23ad7c95349ad55f98238ba857a11d1a6c1deca872",
+    "PeraVerification/SosCertB24238Chunks37.lean": "4270c73f13a50a072d3bb9f963ba4d79d04e5c13b1c780db3c38a924ce829e72",
+    "PeraVerification/SosCertB24238Chunks38.lean": "58bf52dac3a61cb1921f46a299e6397e07fe19f52ce5a24ce17047f4d005185f",
+    "PeraVerification/SosCertB24238Chunks39.lean": "1331cae01361f641fe0c60677e5fc6b130a5171d5df0cab1449166ba56642bcb",
+    "PeraVerification/SosCertB24238Chunks4.lean": "59630663461e1ec2bd90beefc59c7b33a985117c8ae8fde213b73927b58ba1f7",
+    "PeraVerification/SosCertB24238Chunks40.lean": "98704bca50d71b76e2df0bc60b923bca233e1b846d47ec2872f532db62d1e153",
+    "PeraVerification/SosCertB24238Chunks41.lean": "531be1eac7cf41b595e9efe078f2b8077445099cd76751a328de18864481edad",
+    "PeraVerification/SosCertB24238Chunks42.lean": "f410ad709928354dbd55d6955eae54337436b527e196db2d6f1d4d1a1c347f9f",
+    "PeraVerification/SosCertB24238Chunks43.lean": "b913ecf702294324e240c60cf4d8ffa7f737f8a8e6a8c365e4f7869602d241f1",
+    "PeraVerification/SosCertB24238Chunks44.lean": "aeddb831f4316df2058808a3d32d1cb88ab2b6a5036a447e98e64a607e1edb2f",
+    "PeraVerification/SosCertB24238Chunks45.lean": "e4ecc26d5d315086634e07fd76c9f7c1f8d69ebcc9d41fde19a84de14c6d2ae2",
+    "PeraVerification/SosCertB24238Chunks46.lean": "8cfaf02b291db0617189d6ca5e9cf47f2c5d43ef43ce023b44917a69b4d65f90",
+    "PeraVerification/SosCertB24238Chunks47.lean": "889621fa6c75ee1f994ed59c731e35f9d50c0ea118062c4b6ca0784d5492483a",
+    "PeraVerification/SosCertB24238Chunks48.lean": "f143a2a3a505d05231e73f944d13ff1406a5771b23d0dca288f0f3a7b9ae2e08",
+    "PeraVerification/SosCertB24238Chunks49.lean": "ef48ed46f648e361abe0601ebf2b84791a71fc7567ae14d38c3d2d6a15a2464a",
+    "PeraVerification/SosCertB24238Chunks5.lean": "385fd54ef5980cb2c490a473da0e69e2c9ccb2259263ac7793b4f118f561934a",
+    "PeraVerification/SosCertB24238Chunks50.lean": "f4a88435bc2347bdc7ea25d3db042770177f1598b9617e44018e00efdc47072e",
+    "PeraVerification/SosCertB24238Chunks51.lean": "aa987335853c8acadf2afe4bffe7e54d8c0d3b4700f4e65a4b75a0b8956dbe70",
+    "PeraVerification/SosCertB24238Chunks52.lean": "1b526cebae9282274bed473bad4797fee8eb418db6ab24eda2a2d8671023c497",
+    "PeraVerification/SosCertB24238Chunks53.lean": "f0ed593ac5a6269c856c7960cf5401f5ebd585ab973f67fbe12eac5e4e1e53cc",
+    "PeraVerification/SosCertB24238Chunks54.lean": "d13056552a7c616257f20fcbe2bfd1d41b280a93b14019a53400eab65bbc05d3",
+    "PeraVerification/SosCertB24238Chunks55.lean": "151c2c7a0645f1f20b28416b194e51729662581dcc6227046f40de209d595bce",
+    "PeraVerification/SosCertB24238Chunks56.lean": "6de1f9903e9e8874c15e09a5f12f4d3808e65e38f47178bc1afb0a61576347a6",
+    "PeraVerification/SosCertB24238Chunks57.lean": "4f25ded83a53a94468f1b10a73a89b1ef9389a5750cb8f47f6bd9bd2d2ddc77f",
+    "PeraVerification/SosCertB24238Chunks58.lean": "3add7f1539ff5ace45c8c15755a0f7a47a9cf66938f5d52f1bea66f20f8e5670",
+    "PeraVerification/SosCertB24238Chunks59.lean": "6cb561e2f951c449750eeecb1d08f2bcc0b51bc2a8ef11da80f2cefd0f903e79",
+    "PeraVerification/SosCertB24238Chunks6.lean": "bb314ead4a4c537596b4720044eae10e0b90fc0cbc2d21b3e8729aaf99c18461",
+    "PeraVerification/SosCertB24238Chunks60.lean": "fad52273c668444e5579c3a4b0d69758d644173cad271ad0aa27d2024110879d",
+    "PeraVerification/SosCertB24238Chunks61.lean": "ec91c9f1b1afa54ca5dac88acbed42132ef4010943809111ab22a4ee2619002b",
+    "PeraVerification/SosCertB24238Chunks62.lean": "a396b9ea37e70ef854a14b1726145b0b68391ec0166b003cdf00446f5b1882d8",
+    "PeraVerification/SosCertB24238Chunks63.lean": "5d45487754b99b7d6d453271530f43694e5eaa96cbfd7de83d25a77177b1e97d",
+    "PeraVerification/SosCertB24238Chunks64.lean": "d3683ad58c97fdca1feb62cdef7729e5b249549c7a8428870f556278d225628f",
+    "PeraVerification/SosCertB24238Chunks65.lean": "7db91982fc8584239decb3a7454a281c4c0c0723bab79c76d29eb071354d6ce8",
+    "PeraVerification/SosCertB24238Chunks66.lean": "44e87ed76d5cd97a0e799c8e3e3e884334bcb3e066e9861a8ccf0e07b4415a00",
+    "PeraVerification/SosCertB24238Chunks67.lean": "a89da8ce5ec65c86a787a296f445e3d842716f9237a4788a382e43df50b549c7",
+    "PeraVerification/SosCertB24238Chunks68.lean": "f35d61d05d96bac03f3d4c9d568a0f6eca04ae4402cde35604be2191587aedd3",
+    "PeraVerification/SosCertB24238Chunks69.lean": "0ae69544408e2567955232f81993c1d009e66735f58948c6ef5e87d082771410",
+    "PeraVerification/SosCertB24238Chunks7.lean": "c039e19f8773e9dfe118e4685a09b5ba9ee2ebfaa2c803cdd12cf689e6dd4353",
+    "PeraVerification/SosCertB24238Chunks70.lean": "c7c4d2e2b05a568aa30049740162335d3a9a03269cad4c87fdb0adb03bb0477e",
+    "PeraVerification/SosCertB24238Chunks71.lean": "5b93db1108986d61104a056481bd10b0f5d5ddd18947fc0d576edbebd9f2020b",
+    "PeraVerification/SosCertB24238Chunks72.lean": "0a6a43f683c74bbb7b4b4f80718f0a873b8880b8350c1093fa5c334ccb9d083f",
+    "PeraVerification/SosCertB24238Chunks73.lean": "0674363af88a72222ee8c71ac499fd86963bf5d34927699f5c1dae7bfdd938e1",
+    "PeraVerification/SosCertB24238Chunks74.lean": "25ae4af0a7e7d725afa465d9c3de8890069af81911862da4a864707b8095bc86",
+    "PeraVerification/SosCertB24238Chunks75.lean": "52d258a85c84aa54fe80d417152c64001e9d67bb75d1c3966e2a8c7c95101f83",
+    "PeraVerification/SosCertB24238Chunks76.lean": "d8ab9365ee85d4e868ed44f81ed83bfcacabd4e80628a75f9314031f4d598847",
+    "PeraVerification/SosCertB24238Chunks77.lean": "6a1c151507193e8ebf5ee18d92d09de5606d164f4ba65db0327ce51548225b9c",
+    "PeraVerification/SosCertB24238Chunks78.lean": "9999dd91e79b6f247bfe77cb515fd37ec84c2196f6651e003f27b3ceaa07d282",
+    "PeraVerification/SosCertB24238Chunks79.lean": "03b234fae7c10d484289cf732047bf1f606c925775c1710603860b975d882642",
+    "PeraVerification/SosCertB24238Chunks8.lean": "e9150f5d9c80f6f7c9eb172ea2d09c0db3c0eaec4271a8c4b559e39948ccd44c",
+    "PeraVerification/SosCertB24238Chunks80.lean": "4aad1e201a6051ed0860ae9778f179c33508c03b732f2476a1fe9b7c0018daec",
+    "PeraVerification/SosCertB24238Chunks81.lean": "b14418e2bded21ab9b0847b9f71290d557e4566754aa7090cd4c79f183ecbc46",
+    "PeraVerification/SosCertB24238Chunks82.lean": "72c3e94f0c1b6083a26f4515939f11ceeac3a8d3e2b5931f8f8984fe02352c4b",
+    "PeraVerification/SosCertB24238Chunks83.lean": "a203d2b7154fb553c57872de8124cc50269ebe7994a3af67d255924221a5bd8d",
+    "PeraVerification/SosCertB24238Chunks84.lean": "a94dbdb166c70331d95cdf2d20c208f87f518e8024bf6c729e5e688f54ccf150",
+    "PeraVerification/SosCertB24238Chunks85.lean": "92f7382d6985257a2335986fd914fd8bde5a35404af83d9318067dfbb74badc5",
+    "PeraVerification/SosCertB24238Chunks86.lean": "cf797e8c7395482b2a17b8c3a3a6af1e69f276f33f33f17d2327e4bab1e4c846",
+    "PeraVerification/SosCertB24238Chunks87.lean": "26d5098d9bf4844c8641e537a52776600e5a4317b94c6d8b4cfad87b81861e7b",
+    "PeraVerification/SosCertB24238Chunks88.lean": "9065c9b44352d3ec7318cd2be1ddac892ad040cc56fe1478acaa064c19326cba",
+    "PeraVerification/SosCertB24238Chunks89.lean": "e017e353ecbb56cded3af572214fe673db0f95fedec1d74849888bbde7edb807",
+    "PeraVerification/SosCertB24238Chunks9.lean": "19c77b9da5324d08c3537ff39bf6d26b1f1b13eaaf60d29d200b2d59ad3c0fac",
+    "PeraVerification/SosCertB24238Chunks90.lean": "c771d2aeb915e3e905c04b78bf38c97cc2aa4bd4670984e12812f161fd54adf1",
+    "PeraVerification/SosCertB24238Chunks91.lean": "88feeb414fcfd4a5e0d1911c93776b5d1399203b2993db65a50b0fae8c22d6cb",
+    "PeraVerification/SosCertB24238Chunks92.lean": "bbd64899ffd636756e9f9ae66d577733bfb28d50631f383a3562eea68656d196",
+    "PeraVerification/SosCertB24238Chunks93.lean": "e5416cc1be38036aa01c09191165eab6fceb00473452aa8d4ba6412e305cb06a",
+    "PeraVerification/SosCertB24238Chunks94.lean": "4477ea260c44d64de78f93782d8d54a373fa0c321dacc465586017ffa3b84e18",
+    "PeraVerification/SosCertB24238Chunks95.lean": "c9b5ea3756e8b60d4a39b3dc752e69c72b6f04de1b90eb1dcbdbd2860494789a",
+    "PeraVerification/SosCertB2Base.lean": "340629f9dba26f18a92c052a94f3abab7adb7adfc16a657f889c324c5e3cb282",
+    "PeraVerification/SosCertB2Chunks0.lean": "7c14f1d73466d8289ad27ae828096ebd3e192676680003cbcbd0bffdd944a116",
+    "PeraVerification/SosCertB2Chunks1.lean": "9ae12344c92570e5f69df9e48f1a79b44e6ea5629967a64db8ef3f9bc8ba59aa",
+    "PeraVerification/SosCertB2Chunks10.lean": "da8ab516579f90c37b9806faf8405902d088de8311f0a57758c24f34a7c31c58",
+    "PeraVerification/SosCertB2Chunks11.lean": "70a427726f0e82ffe795508c8f50d31ea43ef6fa2cf2478debf978c7fae5bca3",
+    "PeraVerification/SosCertB2Chunks12.lean": "fb5f6a928fded851a6ad16994a17d0631abae4ec0c138d15d319f81a678cba5b",
+    "PeraVerification/SosCertB2Chunks13.lean": "afd3c11c1defe6b1ba9ea78b96193ccd3e86a5e4de69881e770ac5a81924dfa4",
+    "PeraVerification/SosCertB2Chunks14.lean": "5ed135a1beeb8da12789059edcf194ae4ba75d66dc05d870196bd0d308e1e18e",
+    "PeraVerification/SosCertB2Chunks15.lean": "fc29de5b654a13262f1062c3d1a1775d67cf9a5c5da6da20b1e32db070b2e7fd",
+    "PeraVerification/SosCertB2Chunks2.lean": "f83718e6713a3b1373fa9e4b670e3c8266da30ab81c411eafd37d6ab3fecb37f",
+    "PeraVerification/SosCertB2Chunks3.lean": "58a9cd22182001218fb53ace5886e62bedbb88360ae43ad110228e218b2d6bcf",
+    "PeraVerification/SosCertB2Chunks4.lean": "3a7b148ad9337a5e4a44246f7d0a6b620945fda3db331cff5c37ff24559a859a",
+    "PeraVerification/SosCertB2Chunks5.lean": "8c1b54507f831045012dfb46cc7c0541f4fe17083303e88ab0301a559f824098",
+    "PeraVerification/SosCertB2Chunks6.lean": "5bdb44e3800cb6e200d852a5f2043b0b2902a2729dbd419c661b6ea8ba90c2b4",
+    "PeraVerification/SosCertB2Chunks7.lean": "0f4ba7b708710e17e682d94d040fdbd3b96d124464384d60733a56dab5cdba15",
+    "PeraVerification/SosCertB2Chunks8.lean": "1a6faab0d41edb02a51804529a14874fc019d8d3a344ea704461fb83684548ec",
+    "PeraVerification/SosCertB2Chunks9.lean": "7b203959697890b111a748390583c743603dc5a135a538f8bf3890a6018d9d2d",
+    "PeraVerification/SosChecker.lean": "7c161015ec700c71be03dbb27607c8d96b905e1e4be8ed188113d7e72f395b36",
+    "PeraVerification/SosData.lean": "21899ca59d1c5ce642a59567f0e1f99ba8ae7e616d03d42142eb02651302e92d",
+    "PeraVerification/SosReduction.lean": "c291269d112113baf4d7de0857aea0cdc8c6220287340cc5cc001fb6e038b2ca",
     "PeraVerification/TargetProperties.lean": "6a61412aac2841a109d8e42c23a827835abc9222fdb1a3b67fd8fbf9d5eea27f",
+    "PeraVerification/TightUpperBound.lean": "12a3f53463c8a32d8fef4ea9f7ce5a9891f1a168ab1999909d8d1a5dc5b67673",
     "PeraVerification/Usefulness.lean": "46ef72255dd9b9169428ee4bc87d77b67c55ead010411e035fe15111c177775c"
   },
   "toolchain": "leanprover/lean4:v4.24.0",
   "manifest_sha256": "69ae44c1bc32d1bdb7ea5cddece927ad263d768a3e6225f7241be25a0c02c8a5",
   "lakefile_sha256": "030bae1b10f3a0546dca144fba6adb65041e617deb3a81640cbad9a17d9f777a",
-  "verifier_sha256": "444ebd365a9b7bf93444fc886d8a9b9e49bf282fa8a98855ce95870ed98c8622",
+  "verifier_sha256": "71f1f58bd6cbc3fc6114506b229bf810e0287d029a2254a166a7453df8074c41",
   "log_sha256": {
-    "build": "56446786b7e913fd89829c5edec51f242ec772ad8f3a3f480912839f872a0e57",
-    "axioms": "e1b865ecf55bca5a244289b9a766b25118216538aa5f23b47648fc90bc24a497",
-    "version": "dff5e8d9150e29e6cd2f9e63bc2fece06649b14c4adf43d7538c4afe1ad9036a"
+    "build": "9f0793a799fa5b6366e88c5ae8639f2df97870b14d7cbabf7bdc7e06fdf91fab",
+    "axioms": "4d0b1d850b65b6fda7e4ba015ed494248236960f7e099e4cc7787fed9a609134",
+    "version": "36c0bbaf090c97bc8217c6ff497ff9144fd83d9003f12cd505162b943aaaee77"
   },
   "scope": "Lean checked the listed formal statements using the pinned mathlib dependency. Paper-to-statement translation and downstream usefulness are separate claims.",
   "task_usefulness_established": false,

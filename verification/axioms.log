@@ -16,6 +16,28 @@
 'PeraVerification.certified_error_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
 'PeraVerification.lora_rank_one_error_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
 'PeraVerification.fixed_pera_beats_rank_one_lora' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeraVerification.improved_pera_operator_norm_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeraVerification.improved_optimal_error_upper_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeraVerification.improved_bound_lt_previous_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeraVerification.lower_bound_lt_improved_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeraVerification.improved_error_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeraVerification.bilinear_sq_le_opNorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeraVerification.relaxed_mixed_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeraVerification.relaxed_mixed_lower_bound_ca' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeraVerification.pera_mixed_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeraVerification.pera_mixed_lower_bound_ca' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeraVerification.relaxed_right_kernel_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeraVerification.relaxed_left_kernel_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeraVerification.pera_right_kernel_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeraVerification.pera_left_kernel_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeraVerification.relaxed_right_kernel_rho_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeraVerification.relaxed_left_kernel_rho_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeraVerification.relaxed_axis_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeraVerification.relaxed_error_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeraVerification.pera_error_lower_bound_058' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeraVerification.improved_optimal_error_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeraVerification.previous_lower_bound_lt_new' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeraVerification.certified_error_interval_058' depends on axioms: [propext, Classical.choice, Quot.sound]
 theorem PeraVerification.pera_error_lower_bound : ∀ (a b : PeraVerification.V3) (h : ℝ),
   1 / √3 ≤ ‖PeraVerification.target - PeraVerification.pera a b h‖ :=
 fun a b h =>
@@ -435,3 +457,65 @@ theorem PeraVerification.certified_error_interval : 1 / √3 ≤ sInf PeraVerifi
 theorem PeraVerification.fixed_pera_beats_rank_one_lora : ‖PeraVerification.target - PeraVerification.fixedPera‖ < 1 ∧
   ∀ (a b : PeraVerification.V3), 1 ≤ ‖PeraVerification.target - PeraVerification.pera a b 0‖ :=
 ⟨PeraVerification.fixed_pera_operator_norm_lt_one, PeraVerification.lora_rank_one_error_lower_bound⟩
+theorem PeraVerification.improved_error_interval : 1 / √3 ≤ sInf PeraVerification.errorSet ∧
+  sInf PeraVerification.errorSet ≤ 6511 / 10000 :=
+⟨PeraVerification.optimal_error_lower_bound, PeraVerification.improved_optimal_error_upper_bound⟩
+theorem PeraVerification.relaxed_error_ge : ∀ (a b : PeraVerification.V3) (l m : ℝ),
+  29 / 50 ≤ ‖PeraVerification.target - PeraVerification.relaxedPera a b l m‖ :=
+fun a b l m =>
+  (sq_le_sq₀
+        (Mathlib.Meta.NormNum.isRat_le_true
+          (Mathlib.Meta.NormNum.IsNNRat.to_isRat
+            (Mathlib.Meta.NormNum.IsNat.to_isNNRat (Mathlib.Meta.NormNum.isNat_ofNat ℝ Nat.cast_zero)))
+          (Mathlib.Meta.NormNum.IsNNRat.to_isRat
+            (Mathlib.Meta.NormNum.isNNRat_div
+              (Mathlib.Meta.NormNum.isNNRat_mul (Eq.refl HMul.hMul)
+                (Mathlib.Meta.NormNum.IsNat.to_isNNRat (Mathlib.Meta.NormNum.isNat_ofNat ℝ (Eq.refl 29)))
+                (Mathlib.Meta.NormNum.isNNRat_inv_pos
+                  (Mathlib.Meta.NormNum.IsNat.to_isNNRat (Mathlib.Meta.NormNum.isNat_ofNat ℝ (Eq.refl 50))))
+                (Eq.refl (Nat.mul 29 1)) (Eq.refl 50))))
+          (Eq.refl true))
+        (norm_nonneg (PeraVerification.target - PeraVerification.relaxedPera a b l m))).mp
+    (PeraVerification.relaxed_error_sq_ge a b l m)
+theorem PeraVerification.certified_error_interval_058 : 29 / 50 ≤ sInf PeraVerification.errorSet ∧
+  sInf PeraVerification.errorSet ≤ 6511 / 10000 :=
+⟨PeraVerification.improved_optimal_error_lower_bound, PeraVerification.improved_optimal_error_upper_bound⟩
+'PeraVerification.tight_pera_operator_norm_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeraVerification.tight_optimal_error_upper_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeraVerification.tight_bound_lt_improved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeraVerification.R1_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeraVerification.R2_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeraVerification.R1_perp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeraVerification.R2_perp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeraVerification.R1_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeraVerification.R2_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeraVerification.K_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeraVerification.K_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeraVerification.sos_template' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeraVerification.sos_template_weak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeraVerification.four_bound_template' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeraVerification.four_bound_template_weak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeraVerification.error_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeraVerification.error_perm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeraVerification.error_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeraVerification.norm_submatrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeraVerification.reduce_to_normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeraVerification.pera_bound_of_normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeraVerification.pera_bound_of_normalized_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeraVerification.Sos.rows_contra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeraVerification.Sos.nonneg_chunk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeraVerification.X_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeraVerification.QT_of_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeraVerification.XY_of_QT' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeraVerification.det_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeraVerification.trace_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeraVerification.regionA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeraVerification.regionB1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeraVerification.regionB2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeraVerification.sos_normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeraVerification.sos_optimal_error_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeraVerification.pera_error_lower_bound_065' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeraVerification.sos_normalized_4238' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeraVerification.sos_optimal_error_lower_bound_4238' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeraVerification.optimal_error_lower_bound_0650999' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeraVerification.certified_error_interval_sos' depends on axioms: [propext, Classical.choice, Quot.sound]

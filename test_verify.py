@@ -48,4 +48,18 @@ class VerificationGateTests(unittest.TestCase):
             self.assertEqual(result['status'],'verification_failed')
             self.assertEqual(result['command_exit_codes'],{'build':1})
 
+    def test_receipt_is_platform_independent(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root=Path(temp);self.fixture(root)
+            (root/'PeraVerification/Sub.lean').write_text('-- test fixture only\n')
+            audit="'PeraVerification.testTheorem' depends on axioms: [propext]\r\n"
+            replies=[SimpleNamespace(returncode=0,stdout=x) for x in ('build ok\r\n',audit,'Lean 4.24.0\r\n')]
+            with patch.object(module,'HERE',root),patch.object(module.subprocess,'run',side_effect=replies):
+                module.verify(root/'out')
+            for name in ('build.log','axioms.log','version.log','result.json'):
+                self.assertNotIn(b'\r',(root/'out'/name).read_bytes())
+            result=json.loads((root/'out/result.json').read_text(encoding='utf-8'))
+            self.assertEqual(result['status'],'verified')
+            self.assertIn('PeraVerification/Sub.lean',result['source_sha256'])
+
 if __name__=='__main__':unittest.main()

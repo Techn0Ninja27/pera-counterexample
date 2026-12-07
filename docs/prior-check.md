@@ -26,9 +26,9 @@ parent agent. This is a search record, not a proof of originality.
 
 ## Assessment
 
-Worth a short private author note: the issue remains in the final publication,
-and the explicit positive-distance counterexample makes the proposed correction
-checkable. The elementary subset-minimization principle is not new mathematics.
+The issue remained in the final publication, and the explicit
+positive-distance counterexample made the proposed correction checkable, so a
+short note was sent to the authors. The elementary subset-minimization principle is not new mathematics.
 The specific witness and its Lean formalization are the concrete work done here.
 We have not established priority for either.
 
@@ -36,5 +36,6 @@ Private correspondence, unindexed reviews, deleted discussions and unpublished
 observations are outside this search. Therefore the conclusion is **no prior
 public correction found**, not **first discovery proved**.
 
-Keep the first contact focused on the theorem. The code-path probe is a separate
-observation and is omitted from the submission draft. No message was sent.
+The note to the authors covered the theorem only. A separate code-path probe was
+not included. The issue was reported to the authors on 18 November 2026; this
+search record is otherwise unchanged.
